@@ -1,0 +1,7 @@
+{
+  "name": "CultureBridge Pro",
+  "description": "An advanced cross-cultural music translation system that generates 30-second compositions with accompaniment and MIDI export capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
